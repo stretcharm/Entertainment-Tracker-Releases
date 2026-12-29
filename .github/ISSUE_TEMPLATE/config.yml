@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something private
+    url: https://entertainment-tracker-tmdb.ent-tracker.workers.dev/privacy
+    about: Issues are public. For privacy requests or security problems, use the email address in the privacy policy.

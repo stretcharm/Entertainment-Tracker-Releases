@@ -1,0 +1,33 @@
+name: Something isn't working
+description: Report a fault in the app
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please don't include passwords, sign-in codes, API keys or a copy of your library.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: Say what you did, what you expected and what happened instead. Screenshots help.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Settings, under About.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System
+      options: [Windows, macOS, Linux, Android]
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error messages
+      description: Paste any message the app showed. If you add lines from its log file, read them first and remove anything private.

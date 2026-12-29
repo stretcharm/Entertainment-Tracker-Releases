@@ -1,0 +1,29 @@
+Entertainment Tracker - Freeware Licence
+
+Copyright (c) 2025-2026 Phil Armstrong. All rights reserved.
+
+1. You may install and use Entertainment Tracker free of charge, on any number
+   of devices.
+
+2. You may give unmodified copies of the installer to others, free of charge
+   and with this licence included.
+
+3. Without written permission from the copyright holder, you may not:
+   - sell, rent or charge for the software, or bundle it with something that is
+     sold;
+   - distribute modified versions of the software or its source code;
+   - remove or change the copyright, licence or attribution notices in it.
+
+4. If you have been given access to the source code, you may change it in order
+   to contribute to this project. By contributing, you allow the copyright
+   holder to use and distribute your contribution as part of the software.
+
+5. Third-party components included in the software remain under their own
+   licences. Data and images from Trakt, TMDB and JustWatch belong to their
+   owners and are subject to those services' own terms.
+
+6. The software is provided "as is", without warranty of any kind, express or
+   implied, including the warranties of merchantability, fitness for a
+   particular purpose and non-infringement. To the extent the law allows, the
+   copyright holder is not liable for any claim, damages or other liability
+   arising from the software or its use, including loss of data.
